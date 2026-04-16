@@ -1,0 +1,1020 @@
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Form1.resources
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\my\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+Z:\my\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\LapTrinhQuanLy\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.sourcelink.json
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+D:\Nam3\HKII\LTQL\BuoiTH1\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmKhachHang.resources
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmNhanVien.resources
+D:\Nam3\HKII\LTQL\BuoiTH2\QuanLyBanHang\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmKhachHang.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmNhanVien.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmSanPham.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH3\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHoaDon.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHoaDon_ChiTiet.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmKhachHang.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmNhanVien.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmSanPham.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ClosedXML.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\RBush.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+Z:\BuoiTH4\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Text.Encoding.CodePages.dll
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHoaDon.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHoaDon_ChiTiet.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmKhachHang.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmNhanVien.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmSanPham.resources
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+Z:\BuoiTH4\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.exe
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll.config
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.deps.json
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.runtimeconfig.json
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ClosedXML.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Humanizer.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\RBush.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHangSanXuat.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHoaDon.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmHoaDon_ChiTiet.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmKhachHang.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmLoaiSanPham.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmMain.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmNhanVien.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmSanPham.resources
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.GenerateResource.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfoInputs.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.AssemblyInfo.cs
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBa.0E1441E5.Up2Date
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\refint\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.pdb
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.genruntimeconfig.cache
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\ref\QuanLyBanHang.dll
+D:\Nam3\HKII\LTQL\Thực hành\BuoiTH6\QuanLyBanHang\obj\Debug\net8.0-windows\QuanLyBanHang.Forms.frmDangNhap.resources
